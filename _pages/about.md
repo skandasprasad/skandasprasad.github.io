@@ -23,6 +23,6 @@ latest_posts:
 ---
 
 I am a master's student in Computer Science at the [NYU Courant Institute of Mathematical Sciences](https://cs.nyu.edu/home/index.html).
-I work on JEPA and World Models under Prof. Yann LeCun, and building Foundation Models for Computational Genomics under Prof. Eran Halperin.
+I work on Self-Supervised Learning and World Models for various domains. I am currently working on JEPA-based world models under Prof. Yann LeCun, and on Self-Supervised Learning for Genomics and Healthcare under Prof. Eran Halperin.
 
 Before NYU, I completed a B.Tech. in Computer Science and Engineering at PES University and worked as a research intern at Bosch in Bengaluru.
